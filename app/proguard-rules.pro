@@ -1,0 +1,3 @@
+-keep class com.isoapp.** { *; }
+-keep class kotlinx.serialization.** { *; }
+-keep class org.apache.pdfbox.** { *; }
